@@ -1,0 +1,1 @@
+export function Footer() { return <footer className="footer"><div className="content-width footer-row"><a className="brand brand--footer" href="#top"><span className="brand-mark">О</span><span>ОНЬСОН<br /><em>ХҮҮ</em></span></a><p>Гараар бүтээгдсэн ухаалаг тоглоом.<br />Монгол улсад бүтээгдэв.</p><span className="copyright">© 2026 UJI ORGIL</span></div></footer> }

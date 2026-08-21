@@ -1,0 +1,5 @@
+import { motion } from 'framer-motion'
+
+const photos = [['https://images.unsplash.com/photo-1594784051403-3b8f5a7a6c5c?auto=format&fit=crop&w=900&q=85', 'Тоглоомын мөч'], ['https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=85', 'Сониуч гар'], ['https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=900&q=85', 'Байгалийн материал']]
+
+export function Gallery() { return <section className="gallery-section content-width"><div className="section-label">03 — Тоглох мөчүүд</div><div className="gallery-head"><h2>Өдөр бүрийн<br /><i>жижиг нээлт.</i></h2><p>Бодит мод, бодит гар, бодит баяр.</p></div><div className="gallery-grid">{photos.map(([src, alt], i) => <motion.figure key={src} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * .1 }}><img src={src} loading="lazy" width="900" height="1100" alt={alt} /><figcaption>0{i + 1} / {alt}</figcaption></motion.figure>)}</div></section> }

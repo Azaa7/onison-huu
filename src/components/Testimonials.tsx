@@ -1,0 +1,3 @@
+const reviews = [['“Хүү маань утсаа тавиад бүтэн орой тоглосон. Тайлах болгондоо өөрөө баярладаг нь хамгийн гоё.”', 'Саруул, ээж'], ['“Бэлэглэхэд утгатай, өөрөө ч тоглоход сонирхолтой. Модны чанар үнэхээр мэдэгддэг.”', 'Бат, аав'], ['“Хүүхдүүдэд монгол тоглоом танилцуулах сайхан эхлэл болсон.”', 'Номин, багш']]
+
+export function Testimonials() { return <section className="reviews-section content-width"><div className="section-label">05 — Тэд юу хэлэв?</div><div className="reviews-grid">{reviews.map(([quote, author]) => <blockquote key={author}><span className="quote-mark">“</span><p>{quote}</p><cite>{author}</cite></blockquote>)}</div></section> }
