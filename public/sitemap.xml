@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://onsonhuu.mn/</loc><xhtml:link rel="alternate" hreflang="mn" href="https://onsonhuu.mn/mn/"/><xhtml:link rel="alternate" hreflang="en" href="https://onsonhuu.mn/en/"/><priority>1.0</priority></url>
+  <url><loc>https://onsonhuu.mn/mn/</loc><priority>0.9</priority></url>
+  <url><loc>https://onsonhuu.mn/en/</loc><priority>0.9</priority></url>
+  <url><loc>https://onsonhuu.mn/#products</loc><priority>0.8</priority></url>
+  <url><loc>https://onsonhuu.mn/#partners</loc><priority>0.7</priority></url>
+  <url><loc>https://onsonhuu.mn/#contact</loc><priority>0.7</priority></url>
+</urlset>
